@@ -1,9 +1,9 @@
 1.Possible call paths of insert/delete operation
 ====
 ### insert operation path
-![bpt_insertion.drawio](uploads/354df61bb2da5a12bee0c9be2d0b4aa2/bpt_insertion.drawio.png)
+![image](https://user-images.githubusercontent.com/88487885/213924012-e356dba6-5170-4569-a54b-259f4c5d6923.png)
 ### delete operation path
-![bpt_deletion.drawio](uploads/3bfa54b66c66e5dd7558f4eb1daf50a4/bpt_deletion.drawio.png)
+![image](https://user-images.githubusercontent.com/88487885/213924029-1aa95e34-cda7-4cd4-944c-ceb3b8968d6f.png)
 
 2.Detail flow of structure modifications (split, merge)
 ===
