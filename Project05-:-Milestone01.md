@@ -123,8 +123,8 @@ db.h
 
 ### ```int db_find(int64_t table_id, int64_t key, char* ret_val,uint16_t* val_size, int trx_id)```
 - Read the ```char* value``` and ```val_size``` of the ```key```
-![image](uploads/c4874d799c77190b4841caf1dca8f1a3/image.png)
+![image](https://user-images.githubusercontent.com/88487885/213924066-2c0ba70b-f6a3-47c4-a2fa-981097f5eebd.png)
 
 ### ```int db_update(int64_t table_id, int64_t key, char* value, uint16_t new_val_size,uint16_t* old_value_size, int trx_id)```
 - Update the ```char* value``` and ```val_size```(```old_val_size``` to ```new_val_size```) of the ```key```
-![image](uploads/f21b641c9496b663586ae8ddf181ef98/image.png)
+![image](https://user-images.githubusercontent.com/88487885/213924072-bb800b37-d102-4cd9-aed0-fbbcae5228a1.png)
