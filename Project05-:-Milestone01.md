@@ -122,7 +122,7 @@ db.h
 - Declared the function ```init_lock_table()``` & ```init_trx_table()```
 
 ### ```int db_find(int64_t table_id, int64_t key, char* ret_val,uint16_t* val_size, int trx_id)```
-- Read the ```char* value``` and ```val_size``` of the ```key```
+- Read the ```char* value``` and ```val_size``` of the ```key```  
 ![image](https://user-images.githubusercontent.com/88487885/213924066-2c0ba70b-f6a3-47c4-a2fa-981097f5eebd.png)
 
 ### ```int db_update(int64_t table_id, int64_t key, char* value, uint16_t new_val_size,uint16_t* old_value_size, int trx_id)```
